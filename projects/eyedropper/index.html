@@ -6,10 +6,11 @@
     <title>Eyedropper Device | FISH at UVA</title>
     <meta
             name="description"
-            content="A reusable, universal eye-drop administration aid built by FISH at UVA to improve accuracy and accessibility for patients with limited grip strength or dexterity."
+            content="A reusable eye-drop administration aid built by FISH at UVA to improve accuracy and accessibility for patients with limited grip strength or dexterity."
     />
     <link rel="stylesheet" href="/css/styles.css" />
     <link rel="icon" type="image/png" href="/assets/brand/fish-main.png" />
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 </head>
 
 <body>
@@ -29,6 +30,9 @@
                         A reusable attachment for eye-drop bottles that helps patients with tremors, arthritis,
                         or reduced dexterity aim, squeeze, and apply their eye medication accurately.
                     </p>
+                    <p class="project-detail-hero__sub">
+                        This is still a prototype, shown here in its current state.
+                    </p>
                     <span class="project-detail-status">Multiple prototype generations tested</span>
                 </div>
                 <div class="project-detail-hero__media">
@@ -43,18 +47,17 @@
             <p class="projects-eyebrow">The Problem</p>
             <h2 class="project-detail-section__title">Eye drops are harder to use than they look</h2>
             <p>
-                Millions of Americans rely on eye drops for conditions like dry eye disease, glaucoma,
-                post-operative care, allergies, and infections. But administering them reliably requires
-                grip strength, steady hands, depth perception, and the ability to aim a small bottle
-                precisely over the eye; all of which become difficult with arthritis, tremors, poor
-                dexterity, or age.
+                About 117 million people in the U.S. used eye drops or eye wash in 2020.<sup class="project-detail-cite"><a href="#references">[1]</a></sup> Drops treat
+                dry eye, glaucoma, allergies, infections, and recovery after surgery. About 16 million
+                U.S. adults have diagnosed dry eye disease alone,<sup class="project-detail-cite"><a href="#references">[2]</a></sup> and it becomes more common with
+                age.<sup class="project-detail-cite"><a href="#references">[3]</a></sup>
             </p>
             <p>
-                The result is wasted medication, contamination risk, missed doses, and lower adherence to
-                treatment. Devices already on the market, such as AutoDrop, AutoSqueeze, EziDrops,
-                GentleDrop, and NanoDropper, each solve one piece of the problem: aiming, or squeeze
-                force, or drop size, but none combine all of them into one low-cost, universally
-                compatible design.
+                Putting a drop in takes grip strength, a steady hand, depth perception, and often an
+                uncomfortable head tilt. In a small study of 45 people with glaucoma or high eye pressure,
+                one in three did not instill a single drop as instructed, and 64% touched the bottle tip
+                to the eye or the skin around it before being coached.<sup class="project-detail-cite"><a href="#references">[4]</a></sup> That can waste medication and
+                risks contaminating the bottle.
             </p>
         </div>
     </section>
@@ -62,23 +65,22 @@
     <section class="project-detail-section project-detail-section--tint">
         <div class="container">
             <p class="projects-eyebrow">Our Solution</p>
-            <h2 class="project-detail-section__title">A nose-bridge anchor that stabilizes and aims for you</h2>
+            <h2 class="project-detail-section__title">A nose-bridge anchor and an easier squeeze</h2>
             <p>
-                Our device is a reusable attachment that fits over existing eye-drop bottles rather than
-                requiring a new bottle design. A flexible body reduces the force needed to squeeze the
-                bottle, while a nose-bridge anchor stabilizes the device against the user's face and keeps
-                the bottle consistently aligned above the eye.
+                Our device is a reusable attachment for existing eye-drop bottles, so patients don't need
+                to change medications or packaging. It is designed to make squeezing easier and to hold
+                the bottle in a consistent position above the eye.
             </p>
             <ul class="project-detail-specs">
-                <li>Flexible, squeeze-assist body lowers the grip force required to dispense a drop.</li>
-                <li>Nose-bridge anchor references the face itself to hold aim, rather than relying on the
-                    user's hand alone.</li>
-                <li>Designed to fit a wide range of commercially available bottle geometries, no need to
-                    switch medications or packaging.</li>
-                <li>Developed through iterative prototyping: cardboard mockups, CAD models, and 3D-printed
-                    PLA and TPU parts, refined with feedback from practicing ophthalmologists.</li>
-                <li>Design considerations included sterility, ease of cleaning, and minimizing neck strain
-                    during use.</li>
+                <li>A flexible TPU body with two rigid wings helps the user squeeze the bottle with less
+                    force.</li>
+                <li>A nose-bridge anchor uses the face as a reference point, so aim doesn't depend on the
+                    hand alone.</li>
+                <li>Designed to fit a range of commercial bottle shapes.</li>
+                <li>Developed through cardboard mockups, CAD models, and 3D-printed PLA and TPU
+                    prototypes.</li>
+                <li>Feedback from practicing ophthalmologists shaped our focus on simplicity, bottle
+                    compatibility, aiming, sterility, and less neck strain.</li>
             </ul>
         </div>
     </section>
@@ -88,10 +90,10 @@
             <p class="projects-eyebrow">Proof It Works</p>
             <h2 class="project-detail-section__title">Tested across face shapes and prototype generations</h2>
             <p>
-                We iterated through multiple prototype generations, cardboard, CAD, PLA, and TPU,
-                evaluating fit and function at each stage. Preliminary user testing showed that the
+                We built and evaluated several generations of prototypes. In preliminary user testing, the
                 nose-bridge alignment system accommodated different face shapes and improved positioning
-                consistency compared to using a bottle unassisted.
+                consistency. We have not yet run a formal usability study or measured drop accuracy,
+                squeeze force, or medication saved.
             </p>
             <div class="project-detail-stats">
                 <div class="project-detail-stat">
@@ -103,12 +105,12 @@
                     <span class="project-detail-stat__label">Target retail price</span>
                 </div>
                 <div class="project-detail-stat">
-                    <span class="project-detail-stat__value">Universal</span>
-                    <span class="project-detail-stat__label">Fits existing eye-drop bottles, no new packaging</span>
+                    <span class="project-detail-stat__value">Reusable</span>
+                    <span class="project-detail-stat__label">Made for existing bottles, no new packaging</span>
                 </div>
                 <div class="project-detail-stat">
                     <span class="project-detail-stat__value">16M+</span>
-                    <span class="project-detail-stat__label">U.S. adults diagnosed with dry eye disease alone<sup class="project-detail-cite"><a href="#references">[1]</a></sup></span>
+                    <span class="project-detail-stat__label">U.S. adults diagnosed with dry eye disease<sup class="project-detail-cite"><a href="#references">[2]</a></sup></span>
                 </div>
             </div>
         </div>
@@ -116,17 +118,138 @@
 
     <section class="project-detail-section project-detail-section--tint">
         <div class="container">
-            <p class="projects-eyebrow">Resources</p>
-            <div class="project-detail-resources">
-                <div class="project-detail-resources__copy">
-                    <h3>Open source, coming soon</h3>
-                    <p>
-                        We're preparing this project for open-source release. CAD files, a bill of materials,
-                        and build instructions will be posted here so anyone can reproduce the device.
-                    </p>
-                </div>
-                <span class="project-detail-resources__badge">Files coming soon</span>
+            <p class="projects-eyebrow">3D Model</p>
+            <h2 class="project-detail-section__title">See it from every angle</h2>
+            <p>
+                Drag to rotate and scroll or pinch to zoom. On a supported phone, tap "View in your space"
+                to place it in AR.
+            </p>
+
+            <div class="project-detail-viewer__frame">
+                <model-viewer
+                        src="/projects/eyedropper/web-models/eyedropper-device.glb"
+                        ios-src="/projects/eyedropper/web-models/eyedropper-device.usdz"
+                        alt="3D model of the FISH eyedropper device"
+                        camera-controls
+                        touch-action="pan-y"
+                        auto-rotate
+                        camera-orbit="0deg 60deg auto"
+                        environment-image="https://modelviewer.dev/shared-assets/environments/aircraft_workshop_01_1k.hdr"
+                        exposure="0.6"
+                        shadow-intensity="2"
+                        shadow-softness="0.7"
+                        tone-mapping="neutral"
+                        ar
+                        ar-modes="webxr scene-viewer quick-look"
+                >
+                    <button slot="ar-button" class="project-detail-viewer__ar-btn">View in your space</button>
+                </model-viewer>
             </div>
+            <p class="project-detail-viewer__hint">Model not loading? Your browser may not support WebGL, try Chrome, Safari, or Edge.</p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">Alternatives</p>
+            <h2 class="project-detail-section__title">What else is out there</h2>
+            <p>
+                Several eye-drop aids already exist, including:<sup class="project-detail-cite"><a href="#references">[5]</a></sup>
+            </p>
+            <ul class="project-detail-specs">
+                <li><strong>AutoDrop:</strong> attaches to the bottle and rests around the eye to help
+                    with aim.</li>
+                <li><strong>AutoSqueeze:</strong> adds a wing on each side of the bottle to make squeezing
+                    easier.</li>
+                <li><strong>GentleDrop:</strong> holds the bottle in a sleeve that rests on the bridge of
+                    the nose.</li>
+                <li><strong>Nanodropper:</strong> an adapter that makes each drop smaller.</li>
+            </ul>
+            <p>
+                Nose-bridge alignment is not a new idea on its own, and it also appears in patented
+                designs.<sup class="project-detail-cite"><a href="#references">[6]</a></sup> Our goal is to combine alignment and squeeze assistance in one low-cost,
+                reusable attachment.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">Risk &amp; Regulation</p>
+            <h2 class="project-detail-section__title">What it would take to bring this to patients</h2>
+            <p>
+                The main risks we've identified are the device or bottle touching the eye, a poor bottle
+                fit, releasing more than one drop, discomfort, and breakage. We address them with smooth
+                contact surfaces, durable and cleanable materials, fit testing across bottle shapes, and
+                planned changes to make dosing more consistent. Development considered ISO 14971 (risk
+                management), ISO 10993 (biocompatibility), and FDA human factors guidance.<sup class="project-detail-cite"><a href="#references">[7]</a></sup>
+            </p>
+            <p>
+                Ophthalmic dispensers fall under FDA product code LXQ. In 2022 the FDA proposed
+                classifying them as Class I devices exempt from premarket notification, and its advisory
+                panel generally agreed that Class I was appropriate.<sup class="project-detail-cite"><a href="#references">[8]</a></sup> We have not found a final rule,
+                so the pathway would need to be confirmed. Our prototype has not been reviewed by the
+                FDA.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">Cost &amp; Impact</p>
+            <h2 class="project-detail-section__title">Built to be affordable</h2>
+            <p>
+                A printed prototype uses about 38 g of TPU (about $1.61) and 25 g of PLA (about $0.33),
+                for $1.94 in material. We estimate $2 to $4 per unit to manufacture at commercial volume,
+                including materials, assembly, packaging, and quality checks. These are early estimates.
+            </p>
+            <p>
+                The device is meant for people who find eye drops hard to use, including older adults and
+                people with arthritis, tremors, limited dexterity, or low vision, along with their
+                caregivers. Possible routes to them include online sales, pharmacies, eye clinics, and
+                assisted-living and rehabilitation centers.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">Resources</p>
+            <h2 class="project-detail-section__title">Download the files</h2>
+            <p>
+                Download the CAD files to study, modify, or build your own. They reflect the current
+                prototype. This is a student research project, not an approved medical device, and the
+                printed parts have not been validated for cleaning or contact with the face or eyes.
+            </p>
+            <div class="project-detail-downloads">
+                <div class="project-detail-downloads__group">
+                    <h4>To 3D print</h4>
+                    <p>
+                        Print the flexible body in TPU, and the nose adapter and two rigid wings in PLA.
+                        The STL zip has one wing file, so print it twice.
+                    </p>
+                    <div class="project-detail-downloads__links">
+                        <a href="/projects/eyedropper/downloads/EyedropperDevice-parts-3MF.zip" download>Parts, 3MF (.zip)</a>
+                        <a href="/projects/eyedropper/downloads/EyedropperDevice-parts-STL.zip" download>Parts, STL (.zip)</a>
+                    </div>
+                </div>
+                <div class="project-detail-downloads__group">
+                    <h4>To edit the design</h4>
+                    <p>STEP files open in CAD tools such as Onshape, Fusion, or SolidWorks.</p>
+                    <div class="project-detail-downloads__links">
+                        <a href="/projects/eyedropper/downloads/EyedropperDevice-assembly.step" download>Full assembly (.step)</a>
+                        <a href="/projects/eyedropper/downloads/EyedropperDevice-parts-STEP.zip" download>Parts, STEP (.zip)</a>
+                    </div>
+                </div>
+                <div class="project-detail-downloads__group">
+                    <h4>Bill of materials</h4>
+                    <p>About 38 g of TPU filament and 25 g of PLA filament.</p>
+                </div>
+            </div>
+            <p class="project-detail-license">
+                CAD files are licensed under
+                <a href="/projects/eyedropper/downloads/LICENSE-CAD.txt">CC BY 4.0</a>, © 2026 Frugal Innovations in Sustainable Healthcare (FISH) at UVA.
+            </p>
         </div>
     </section>
 
@@ -134,7 +257,14 @@
         <div class="container">
             <h2 class="project-detail-refs__title">References</h2>
             <ol class="project-detail-sources">
+                <li>Statista. Usage of eye drops and eye wash in the U.S., based on Simmons National Consumer Survey and U.S. Census data. <a href="https://www.statista.com/statistics/285907/usage-of-eye-drops-and-eye-wash-in-the-us-trend/" target="_blank" rel="noopener">https://www.statista.com/statistics/285907/usage-of-eye-drops-and-eye-wash-in-the-us-trend/</a></li>
                 <li>Farrand KF, Fridman M, Stillman IÖ, Schaumberg DA. Prevalence of diagnosed dry eye disease in the United States among adults aged 18 years and older. <em>Am J Ophthalmol.</em> 2017;182:90–98. <a href="https://pubmed.ncbi.nlm.nih.gov/28705660/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov/28705660/</a></li>
+                <li>Dana R, Bradley JL, Guerin A, et al. Estimated prevalence and incidence of dry eye disease based on coding analysis of a large, all-age United States health care system. <em>Am J Ophthalmol.</em> 2019;202:47–54. <a href="https://doi.org/10.1016/j.ajo.2019.01.026" target="_blank" rel="noopener">https://doi.org/10.1016/j.ajo.2019.01.026</a></li>
+                <li>Lazcano-Gomez G, Castillejos A, Kahook M, Jimenez-Roman J, Gonzalez-Salinas R. Videographic assessment of glaucoma drop instillation. <em>J Curr Glaucoma Pract.</em> 2015;9(2):47–50. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4750026/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC4750026/</a></li>
+                <li>Huggins D, Kaleem M. Advances in eye drop aids. <em>Glaucoma Today.</em> May/June 2024. <a href="https://glaucomatoday.com/articles/2024-may-june/advances-in-eye-drop-aids" target="_blank" rel="noopener">https://glaucomatoday.com/articles/2024-may-june/advances-in-eye-drop-aids</a></li>
+                <li>Kinast R. Eye drop dispensement aid. U.S. Patent US11213424B2, 2022. <a href="https://patents.google.com/patent/US11213424B2/en" target="_blank" rel="noopener">https://patents.google.com/patent/US11213424B2/en</a></li>
+                <li>U.S. Food and Drug Administration. Applying human factors and usability engineering to medical devices. <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices" target="_blank" rel="noopener">https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices</a></li>
+                <li>U.S. Food and Drug Administration. Ophthalmic Devices Panel summary minutes, November 10, 2022. <a href="https://www.fda.gov/media/164083/download" target="_blank" rel="noopener">https://www.fda.gov/media/164083/download</a></li>
             </ol>
         </div>
     </section>
