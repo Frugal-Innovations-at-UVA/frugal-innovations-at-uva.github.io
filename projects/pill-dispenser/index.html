@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parkinson's Pill Dispenser | FISH at UVA</title>
+    <meta
+            name="description"
+            content="A frugal, gravity-fed automatic pill dispenser built by FISH at UVA to help early-to-moderate stage Parkinson's patients manage medications independently."
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="icon" type="image/png" href="/assets/brand/fish-main.png" />
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+
+<div data-include="/partials/site-header.html"></div>
+
+<main class="page">
+
+    <section class="project-detail-hero">
+        <div class="container">
+            <a class="project-detail-back" href="/projects/">← All projects</a>
+            <div class="project-detail-hero__grid">
+                <div>
+                    <p class="projects-eyebrow projects-eyebrow--light">Project 01 · Medical Device</p>
+                    <h1 class="project-detail-hero__title">Parkinson's Pill Dispenser</h1>
+                    <p class="project-detail-hero__sub">
+                        A frugal, gravity-fed automatic pill dispenser that gives early-to-moderate stage
+                        Parkinson's patients back their independence with daily medications, without
+                        requiring constant caregiver presence.
+                    </p>
+                    <p class="project-detail-hero__sub">
+                        This is still a prototype, shown here in its current state. We're actively working
+                        on making the form factor smaller.
+                    </p>
+                    <span class="project-detail-status">Downsizing in progress · Presented at 2026 FISH Showcase</span>
+                </div>
+                <div class="project-detail-hero__media">
+                    <img src="/assets/projects/parkinsons.png" alt="Parkinson's pill dispenser project" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">The Problem</p>
+            <h2 class="project-detail-section__title">Taking medication gets harder as Parkinson’s progresses</h2>
+            <p>
+                Parkinson's disease brings motor deficits, severe tremors, impaired manual dexterity,
+                memory problems, and daytime sleepiness, all of which make managing medications
+                harder.<sup class="project-detail-cite"><a href="#references">[1]</a></sup> Even opening the bottle can be a barrier: in a study of older adults (average
+                age 87), 14% could not open a screw-cap bottle and 32% could not open a snap-lid bottle,
+                and Parkinson's was one of the conditions linked to difficulty.<sup class="project-detail-cite"><a href="#references">[2]</a></sup> Across chronic
+                illnesses in general, about half of patients do not take medications as prescribed.<sup class="project-detail-cite"><a href="#references">[3]</a></sup>
+            </p>
+            <p>
+                Many patients end up relying on a caregiver for every dose. That costs the patient
+                independence and asks the caregiver to be almost constantly available.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">Our Solution</p>
+            <h2 class="project-detail-section__title">A stacked-cone dispenser, driven by a single motor</h2>
+            <p>
+                A caregiver loads the dispenser in advance; after that, the patient can use it
+                independently at home. Each conical holder has 14 slots, and each slot holds every pill
+                needed in one sitting (for example, alternating "AM" and "PM" doses). There are no caps
+                to open and no pills to count.
+            </p>
+            <ul class="project-detail-specs">
+                <li>One motor turns a central square rod. Only the bottom cone has a matching square hole;
+                    the cones stacked above have round holes and stay put.</li>
+                <li>After the bottom cone completes a full rotation, two holes line up with nubs on it and
+                    the cone above drops into place, so it now turns with the motor.</li>
+                <li>A piezo buzzer sounds as the cone rotates to signal medication time. The design also
+                    uses an LED to show when the device is empty, and dispense times are meant to be
+                    customizable.</li>
+                <li>A blocked-off "blank" slot sits over the opening during loading, so pills don't fall
+                    out before their turn.</li>
+                <li>3D-printed PLA and Arduino electronics. To add capacity, print and stack more
+                    cones.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">Proof It Works</p>
+            <h2 class="project-detail-section__title">Tested and presented to BME sponsors</h2>
+            <p>
+                We built a functional prototype and ran repeated tests placing objects in each compartment
+                to confirm the device rotates accurately at customized times and dispenses from the correct
+                slot. We presented the dispenser at the 2026 Frugal Innovations in Sustainable Healthcare
+                Showcase before the organization's biomedical engineering sponsors.
+            </p>
+            <div class="project-detail-stats">
+                <div class="project-detail-stat">
+                    <span class="project-detail-stat__value">&lt; $50</span>
+                    <span class="project-detail-stat__label">Target price per device</span>
+                </div>
+                <div class="project-detail-stat">
+                    <span class="project-detail-stat__value">14</span>
+                    <span class="project-detail-stat__label">Pill slots per cone, expandable with more cones</span>
+                </div>
+                <div class="project-detail-stat">
+                    <span class="project-detail-stat__value">No Wi-Fi</span>
+                    <span class="project-detail-stat__label">No subscription or connectivity required to operate</span>
+                </div>
+                <div class="project-detail-stat">
+                    <span class="project-detail-stat__value">~90,000</span>
+                    <span class="project-detail-stat__label">New Parkinson's diagnoses per year in the U.S.<sup class="project-detail-cite"><a href="#references">[4]</a><a href="#references">[5]</a></sup></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">3D Model</p>
+            <h2 class="project-detail-section__title">See it from every angle</h2>
+            <p>
+                Drag to rotate, scroll or pinch to zoom, and view the dispenser with or without its lid. On
+                a supported phone, tap "View in your space" to place it in AR.
+            </p>
+
+            <div class="project-detail-viewer__frame">
+                <model-viewer
+                        id="parkinsons-model"
+                        src="/projects/pill-dispenser/web-models/parkinson-finalDraft-wLid.glb"
+                        ios-src="/projects/pill-dispenser/web-models/parkinson-finalDraft-wLid.usdz"
+                        alt="3D model of the FISH Parkinson's pill dispenser"
+                        camera-controls
+                        touch-action="pan-y"
+                        auto-rotate
+                        environment-image="https://modelviewer.dev/shared-assets/environments/aircraft_workshop_01_1k.hdr"
+                        exposure="0.6"
+                        shadow-intensity="2"
+                        shadow-softness="0.7"
+                        tone-mapping="neutral"
+                        ar
+                        ar-modes="webxr scene-viewer quick-look"
+                >
+                    <button slot="ar-button" class="project-detail-viewer__ar-btn">View in your space</button>
+                </model-viewer>
+            </div>
+
+            <div class="project-detail-viewer__controls">
+                <button type="button" class="project-detail-viewer__btn is-active" data-lid="on">With Lid</button>
+                <button type="button" class="project-detail-viewer__btn" data-lid="off">No Lid</button>
+            </div>
+            <p class="project-detail-viewer__hint">Model not loading? Your browser may not support WebGL, try Chrome, Safari, or Edge.</p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">Alternatives</p>
+            <h2 class="project-detail-section__title">What else is out there</h2>
+            <p>
+                Several automatic dispensers are already sold. Listed prices and features as of 2026:<sup class="project-detail-cite"><a href="#references">[6]</a><a href="#references">[7]</a></sup>
+            </p>
+            <ul class="project-detail-specs">
+                <li><strong>MOBI:</strong> about $130–$160; 28 compartments.</li>
+                <li><strong>e-pill MedSmart Plus / Voice Pro:</strong> about $295–$325; 28 slots.</li>
+                <li><strong>Hero:</strong> about $100 up front plus a monthly subscription of roughly
+                    $30–$60; connects over Wi-Fi.</li>
+                <li><strong>MedaCube:</strong> about $2,000–$2,200; no required subscription.</li>
+            </ul>
+            <p>
+                Automated pill dispensers also appear in the patent literature, including a design with
+                stackable pill packages and optional network connectivity.<sup class="project-detail-cite"><a href="#references">[8]</a></sup> We don't claim the general
+                idea is new. Our focus is a simple, low-cost, 3D-printable dispenser that needs no Wi-Fi
+                or subscription and expands by adding cones.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">Risk &amp; Regulation</p>
+            <h2 class="project-detail-section__title">What it would take to bring this to patients</h2>
+            <p>
+                The main mechanical risk we've identified is friction moving an upper cone too early,
+                which we reduce by keeping the contact area of the locking features small. Before real use,
+                we would also need to verify dispensing accuracy, guard against double or missed doses,
+                validate the motorized mechanism, write clear instructions, and confirm that printed PLA
+                is safe for contact with pills.
+            </p>
+            <p>
+                The FDA lists solid medication dispensers (product code NXB, 21 CFR 890.5050) as Class I
+                devices that are exempt from 510(k) premarket notification.<sup class="project-detail-cite"><a href="#references">[9]</a></sup> General controls would
+                still apply to a commercial product.<sup class="project-detail-cite"><a href="#references">[10]</a></sup> Our prototype has not been reviewed by the FDA.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section">
+        <div class="container">
+            <p class="projects-eyebrow">Cost &amp; Impact</p>
+            <h2 class="project-detail-section__title">Built to be affordable</h2>
+            <p>
+                The device is mostly printed PLA plus a small set of electronics. Our estimate is about
+                $24 per unit when manufactured in volume, plus about $2 for quality inspection. An extra
+                storage cone needs only filament, at an estimated cost under $1.
+            </p>
+            <p>
+                An estimated 1.1 million people in the U.S. live with Parkinson's, and nearly 90,000 are
+                newly diagnosed each year.<sup class="project-detail-cite"><a href="#references">[4]</a><a href="#references">[5]</a></sup> Our intended users are people in early-to-moderate stages
+                who live at home, before the advanced stages where much more hands-on care is
+                needed.<sup class="project-detail-cite"><a href="#references">[11]</a></sup> Caregivers benefit too, since they can load doses ahead of time instead of
+                being present for each one.
+            </p>
+        </div>
+    </section>
+
+    <section class="project-detail-section project-detail-section--tint">
+        <div class="container">
+            <p class="projects-eyebrow">Resources</p>
+            <h2 class="project-detail-section__title">Download the files</h2>
+            <p>
+                Download the CAD files and Arduino sketch to study, modify, or build your own
+                dispenser. They reflect the current prototype and will change as we make it smaller.
+                This is a student research project, not an approved medical device, so don't rely on it
+                to manage real medication.
+            </p>
+            <div class="project-detail-downloads">
+                <div class="project-detail-downloads__group">
+                    <h4>To 3D print</h4>
+                    <p>
+                        Each part as its own file. Print one of each, plus another upper cone for every
+                        extra cone you want to add. Use 3MF if your slicer supports it, or STL if not.
+                    </p>
+                    <div class="project-detail-downloads__links">
+                        <a href="/projects/pill-dispenser/downloads/ParkinsonPillDispenser-parts-3MF.zip" download>Parts, 3MF (.zip)</a>
+                        <a href="/projects/pill-dispenser/downloads/ParkinsonPillDispenser-parts-STL.zip" download>Parts, STL (.zip)</a>
+                    </div>
+                </div>
+                <div class="project-detail-downloads__group">
+                    <h4>To edit the design</h4>
+                    <p>STEP files open in CAD tools such as Onshape, Fusion, or SolidWorks.</p>
+                    <div class="project-detail-downloads__links">
+                        <a href="/projects/pill-dispenser/downloads/ParkinsonPillDispenser-assembly.step" download>Full assembly (.step)</a>
+                        <a href="/projects/pill-dispenser/downloads/ParkinsonPillDispenser-parts-STEP.zip" download>Parts, STEP (.zip)</a>
+                    </div>
+                </div>
+                <div class="project-detail-downloads__group">
+                    <h4>Arduino code</h4>
+                    <p>
+                        Demonstration sketch for a stepper motor, DS3231 real-time clock, LED, and buzzer.
+                        It advances one slot every 10 seconds, so change the schedule for any other use.
+                        Requires the RTClib library.
+                    </p>
+                    <div class="project-detail-downloads__links">
+                        <a href="/projects/pill-dispenser/downloads/Parkinson_Code.ino" download>Download .ino</a>
+                    </div>
+                </div>
+                <div class="project-detail-downloads__group">
+                    <h4>Bill of materials</h4>
+                    <p>Coming soon.</p>
+                </div>
+            </div>
+            <p class="project-detail-license">
+                CAD files are licensed under
+                <a href="/projects/pill-dispenser/downloads/LICENSE-CAD.txt">CC BY 4.0</a> and the Arduino code
+                under the <a href="/projects/pill-dispenser/downloads/LICENSE-code.txt">MIT License</a>,
+                © 2026 Frugal Innovations in Sustainable Healthcare (FISH) at UVA.
+            </p>
+        </div>
+    </section>
+
+    <section id="references" class="project-detail-section project-detail-section--refs">
+        <div class="container">
+            <h2 class="project-detail-refs__title">References</h2>
+            <ol class="project-detail-sources">
+                <li>Jones S, Patel J, Twigg M, Ray Chaudhuri K. What is known about the challenges people with Parkinson’s disease experience with their medicines and what solutions have been explored to overcome them? A scoping review. <em>Int J Pharm Pract.</em> 2024;32(6):431–445. <a href="https://doi.org/10.1093/ijpp/riae051" target="_blank" rel="noopener">https://doi.org/10.1093/ijpp/riae051</a></li>
+                <li>Beckman A, Bernsten C, Parker MG, Thorslund M, Fastbom J. The difficulty of opening medicine containers in old age: a population-based study. <em>Pharm World Sci.</em> 2005;27(5):393–398. <a href="https://doi.org/10.1007/s11096-005-7903-z" target="_blank" rel="noopener">https://doi.org/10.1007/s11096-005-7903-z</a></li>
+                <li>Brown MT, Bussell JK. Medication adherence: WHO cares? <em>Mayo Clin Proc.</em> 2011;86(4):304–314. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3068890/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC3068890/</a></li>
+                <li>American Parkinson Disease Association. What is Parkinson’s disease? <a href="https://www.apdaparkinson.org/what-is-parkinsons/" target="_blank" rel="noopener">https://www.apdaparkinson.org/what-is-parkinsons/</a></li>
+                <li>Parkinson’s Foundation. Statistics. <a href="https://www.parkinson.org/understanding-parkinsons/statistics" target="_blank" rel="noopener">https://www.parkinson.org/understanding-parkinsons/statistics</a></li>
+                <li>Caring Village. Automatic pill dispensers: caregiver-reviewed (updated June 2026). <a href="https://caringvillage.com/product-reviews/automatic-pill-dispensers/" target="_blank" rel="noopener">https://caringvillage.com/product-reviews/automatic-pill-dispensers/</a></li>
+                <li>The Senior List. Comparison: automated medication dispensers (February 2026). <a href="https://www.theseniorlist.com/medication/dispensers/" target="_blank" rel="noopener">https://www.theseniorlist.com/medication/dispensers/</a></li>
+                <li>Baarman DW, et al. Pill dispenser. U.S. Patent Application US20130110283A1, 2013. <a href="https://patents.google.com/patent/US20130110283A1/en" target="_blank" rel="noopener">https://patents.google.com/patent/US20130110283A1/en</a></li>
+                <li>U.S. Food and Drug Administration. Product classification: dispenser, solid medication (NXB). <a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?id=NXB" target="_blank" rel="noopener">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpcd/classification.cfm?id=NXB</a></li>
+                <li>U.S. Food and Drug Administration. General controls for medical devices. <a href="https://www.fda.gov/medical-devices/regulatory-controls/general-controls-medical-devices" target="_blank" rel="noopener">https://www.fda.gov/medical-devices/regulatory-controls/general-controls-medical-devices</a></li>
+                <li>Parkinson’s Foundation. Stages of Parkinson’s. <a href="https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/stages" target="_blank" rel="noopener">https://www.parkinson.org/understanding-parkinsons/what-is-parkinsons/stages</a></li>
+            </ol>
+        </div>
+    </section>
+
+    <nav class="container project-detail-nav">
+        <a href="/projects/">← Back to all projects</a>
+        <div class="project-detail-nav__adjacent">
+            <a href="/projects/eyedropper/">Next Project: Eyedropper Device →</a>
+        </div>
+    </nav>
+
+    <div data-include="/partials/contact-strip.html"></div>
+    <div data-include="/partials/site-footer.html"></div>
+
+</main>
+
+<script src="/js/nav.js" defer></script>
+<script src="/js/promo.js" defer></script>
+<script src="/js/includes.js" defer></script>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<script>
+    (function () {
+        var viewer = document.getElementById("parkinsons-model");
+        var buttons = document.querySelectorAll(".project-detail-viewer__btn");
+
+        function sharpenMaterials() {
+            if (!viewer.model) return;
+            viewer.model.materials.forEach(function (material) {
+                if (!material.pbrMetallicRoughness) return;
+                material.pbrMetallicRoughness.setRoughnessFactor(0.3);
+                material.pbrMetallicRoughness.setMetallicFactor(0);
+            });
+        }
+
+        if (viewer) {
+            viewer.addEventListener("load", sharpenMaterials);
+        }
+        var variants = {
+            off: {
+                src: "/projects/pill-dispenser/web-models/parkinson-finalDraft-noLid.glb",
+                iosSrc: "/projects/pill-dispenser/web-models/parkinson-finalDraft-noLid.usdz",
+            },
+            on: {
+                src: "/projects/pill-dispenser/web-models/parkinson-finalDraft-wLid.glb",
+                iosSrc: "/projects/pill-dispenser/web-models/parkinson-finalDraft-wLid.usdz",
+            },
+        };
+
+        buttons.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                var variant = variants[btn.dataset.lid];
+                if (!viewer || !variant) return;
+
+                viewer.setAttribute("src", variant.src);
+                viewer.setAttribute("ios-src", variant.iosSrc);
+
+                buttons.forEach(function (b) { b.classList.remove("is-active"); });
+                btn.classList.add("is-active");
+            });
+        });
+    })();
+</script>
+
+</body>
+</html>

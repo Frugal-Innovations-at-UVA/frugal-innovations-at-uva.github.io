@@ -28,7 +28,8 @@ We recommend running a local server so the site behaves the same as GitHub Pages
 The “repo root” is the folder that contains `index.html`, `css/`, `js/`, and `assets/`.
 
 ### 2) Start the server
-    python3 -m http.server 8000
+    python3 -m http.server 8000 --bind 0.0.0.0
+If you are a Windows user, run python without the 3  
 
 ### 3) Open the site in your browser
 - Home: http://localhost:8000/
@@ -36,6 +37,37 @@ The “repo root” is the folder that contains `index.html`, `css/`, `js/`, and
 
 ### 4) Stop the server
 Press **Ctrl + C** in the terminal window where it’s running.
+
+### Running locally onto a mobile device
+If you are a MAC user run this code to get your IP address:
+    ipconfig getifaddr en0 && ipconfig getifaddr en1
+If you are a Windows user run the following code and look next to Wireless LAN adapter or Ethernet adapter, should be next to IPv4 Address
+    ipconfig
+
+Use the IP that you find and replace "localhost" with the IP in the URL
+- http://000.000.00.00:8000/
+
+### Sharing a local host across networks
+Local hosting only works if your clients are on the same network, there is a way to get around this.
+
+#### MacOS
+1) Run this in Terminal only once:
+    npm install -g localtunnel
+2) Start the server with Python as usual
+    python3 -m http.server 8000 --bind 0.0.0.0
+3) Finally, open a second Terminal window and run this command:
+    lt --port 8000
+This should generate a link for you to share and let people outside of your network see your website draft
+
+#### Windows
+1) Install [Node.js](https://www.google.com/url?sa=i&source=web&rct=j&url=https://nodejs.org/&ved=2ahUKEwjZ_L6q4NeVAxVlF1kFHULXCAIQy_kOegYIAAgGEAE&opi=89978449&cd&psig=AOvVaw00LWpwdT7ISyF2mhhQhBFd&ust=1784310393204000)
+2) Run this in Terminal only once:
+    npm install -g localtunnel
+3) Start the server with Python as usual
+    python -m http.server 8000 --bind 0.0.0.0
+4) Finally, open a second Terminal window and run this command:
+    lt --port 8000
+This should generate a link for you to share and let people outside of your network see your website draft
 
 ---
 
@@ -60,17 +92,17 @@ Full step-by-step instructions (including VS Code + IntelliJ cloning and common 
 ## Quick “I just want to make a small edit” checklist
 
 1) Create a branch  
-   git checkout -b name/issue
+    git checkout -b name/issue
 
 2) Run the site locally  
-   python3 -m http.server 8000
+    python3 -m http.server 8000
 
 3) Edit files, refresh the browser to preview
 
 4) Save your work  
-   git add .
-   git commit -m "Describe what you changed"
-   git push -u origin name/issue
+    git add .
+    git commit -m "Describe what you changed"
+    git push -u origin name/issue
 
 5) Open a Pull Request on GitHub
 

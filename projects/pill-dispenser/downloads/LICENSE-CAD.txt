@@ -1,0 +1,17 @@
+Parkinson's Pill Dispenser CAD files (3MF, STL, STEP)
+
+Copyright (c) 2026 Frugal Innovations in Sustainable Healthcare (FISH) at UVA
+
+These design files are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+Suggested credit:
+"Parkinson's Pill Dispenser" by Frugal Innovations in Sustainable Healthcare (FISH) at UVA,
+https://frugal-innovations.com/projects/pill-dispenser/,
+licensed under CC BY 4.0. Indicate if you made changes.
+
+This is a student research prototype, not an approved medical device. It is
+provided as is, without warranties, as described in the license.
