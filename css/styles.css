@@ -1525,7 +1525,7 @@ body.has-promo .promo-banner{
     box-shadow: 0 10px 24px rgba(8,52,78,0.06);
 }
 
-.project-detail-stat__value{
+.project-detail-section .project-detail-stat__value{
     display: block;
     color: var(--accent);
     font-size: 26px;
@@ -1533,12 +1533,16 @@ body.has-promo .promo-banner{
     line-height: 1.15;
 }
 
-.project-detail-stat__label{
+.project-detail-section .project-detail-stat__label{
     display: block;
     margin-top: 4px;
     color: var(--muted2);
     font-size: 13px;
     font-weight: var(--fw-semibold);
+}
+
+.project-detail-section .project-detail-stats + p{
+    margin-top: 24px;
 }
 
 .project-detail-viewer__frame{
