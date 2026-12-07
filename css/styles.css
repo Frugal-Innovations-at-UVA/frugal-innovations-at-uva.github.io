@@ -1505,6 +1505,10 @@ body.has-promo .promo-banner{
     background: var(--accent);
 }
 
+.project-detail-section .project-detail-specs + p{
+    margin-top: 20px;
+}
+
 .project-detail-stats{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -1679,6 +1683,54 @@ body.has-promo .promo-banner{
     font-size: 14px;
     color: #fff;
     white-space: nowrap;
+}
+
+.project-detail-downloads__group p{
+    margin: 0 0 10px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.project-detail-cite a{
+    color: var(--accent);
+    text-decoration: none;
+    margin-left: 1px;
+}
+
+.project-detail-section .project-detail-license{
+    margin-top: 18px;
+    font-size: 14px;
+}
+.project-detail-license a{
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.project-detail-section--refs{
+    padding: 36px 0;
+    scroll-margin-top: 90px;
+}
+.project-detail-refs__title{
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: var(--fw-extrabold);
+    color: var(--text);
+}
+.project-detail-sources{
+    margin: 0;
+    padding-left: 1.35em;
+    color: var(--muted2);
+    font-size: 12.5px;
+    line-height: 1.65;
+}
+.project-detail-sources li{
+    margin: 8px 0;
+    padding-left: 0.35em;
+}
+.project-detail-sources a{
+    color: inherit;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
 }
 
 .project-detail-nav{
