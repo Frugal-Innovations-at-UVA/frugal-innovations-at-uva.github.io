@@ -151,6 +151,23 @@ To add **October 2026**, it would become:
 | `pdf`    | `/newsletter/<year>/<your-pdf-file-name>`                                  |
 | `cover`  | `/assets/newsletter/<year>/<your-cover-file-name>`                         |
 | `blurb`  | One sentence describing the issue. Keep it short.                          |
+| `links`  | Optional. Names for the "Links from this issue" list (see below).          |
+
+### Naming the links (optional)
+
+The reader page lists every link in the PDF under "Links from this issue".
+To show a name instead of a long web address, add `links` to the issue's block,
+with the address on the left and the name on the right:
+
+```json
+"links": {
+  "https://linktr.ee/FISHuva": "Linktree",
+  "https://www.instagram.com/fish_atuva/": "Instagram"
+}
+```
+
+The address must match the link in the PDF exactly. Any link you leave out
+shows its address. Remember the comma after the line above `"links"`.
 
 ### Punctuation rules (important — JSON is picky)
 
