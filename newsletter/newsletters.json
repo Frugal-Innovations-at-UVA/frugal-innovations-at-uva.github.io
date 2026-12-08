@@ -1,11 +1,41 @@
 [
   {
     "title": "Catch of the Week",
+    "issue": "October 2026",
+    "date": "2026-10-18",
+    "slug": "october-2026",
+    "pdf": "/newsletter/2026/fish-newsletter-october-2026.pdf",
+    "cover": "/assets/newsletter/2026/october-2026.jpg",
+    "blurb": "Research Showcase recap, the chosen design topics, applications and upcoming events.",
+    "links": {
+      "https://myuva.sharepoint.com/:p:/s/UVAMedicalDevicesClub-LeadershipChannel/IQDJOGIUG11RSp29iXSNM_fvAfq9KgMGCr9lR2AUSL232P4?e=YesEAV": "More details on the design topics",
+      "https://forms.cloud.microsoft/r/fAUvSLdC9b": "Development Team Application",
+      "https://uvafoundry.com/entrepreneurship-cup/concept/submit": "E-Cup Concept Competition application",
+      "https://docs.google.com/spreadsheets/d/1FrC0RCGfUu7IK24txKvprH-EeF6K4Pyn_Di-aN0nhxI/edit?usp=sharing": "Office hours sign-up",
+      "https://lists.virginia.edu/sympa/subscribe/medical-device-makeathon?previous_action=info": "Make-A-Thon Updates and Info",
+      "https://linktr.ee/FISHuva": "Linktree",
+      "https://groupme.com/join_group/109354949/YaK5K88R": "GroupMe",
+      "https://lists.virginia.edu/sympa/subscribe/fish26-27?previous_action=info": "FISH listserv",
+      "https://www.instagram.com/fish_atuva/": "Instagram",
+      "https://www.linkedin.com/in/frugal-innovations-in-sustainable-healthcare-fish-268008405/": "LinkedIn"
+    }
+  },
+  {
+    "title": "Catch of the Week",
     "issue": "September 2026",
     "date": "2026-09-02",
     "slug": "september-2026",
     "pdf": "/newsletter/2026/fish-newsletter-september-2026.pdf",
     "cover": "/assets/newsletter/2026/september-2026.jpg",
-    "blurb": "Interest meetings, a first look at the Make-A-Thon, and all the ways to stay connected this year."
+    "blurb": "Interest meetings, a first look at the Make-A-Thon, and all the ways to stay connected this year.",
+    "links": {
+      "https://frugal-innovations.com/make-a-thon/students/": "Make-A-Thon",
+      "https://linktr.ee/FISHuva": "Linktree",
+      "https://groupme.com/join_group/109354949/YaK5K88R": "GroupMe",
+      "https://lists.virginia.edu/sympa/subscribe/fish26-27?previous_action=info": "FISH listserv",
+      "https://lists.virginia.edu/sympa/subscribe/medical-device-makeathon?previous_action=info": "Make-A-Thon Updates and Info",
+      "https://www.instagram.com/fish_atuva/": "Instagram",
+      "https://www.linkedin.com/in/frugal-innovations-in-sustainable-healthcare-fish-268008405/": "LinkedIn"
+    }
   }
 ]

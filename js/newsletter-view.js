@@ -2,7 +2,8 @@
    Renders one newsletter PDF inline with pdf.js. Every page is drawn to a
    canvas scaled to the container width, and any hyperlinks in the PDF are
    overlaid as real clickable anchors. Links are also collected into a
-   "Links from this issue" list below the document as a fallback. */
+   "Links from this issue" list below the document as a fallback. An issue's
+   optional "links" map in newsletters.json gives each URL a readable name. */
 
 (function () {
     var PDFJS_VERSION = "3.11.174";
@@ -34,7 +35,7 @@
         return items.find(function (it) { return it.slug === id; }) || null;
     }
 
-    function renderLinkList(urls) {
+    function renderLinkList(urls, names) {
         if (!urls.length) return;
         var wrap = document.querySelector("[data-nl-links]");
         var list = document.querySelector("[data-nl-links-list]");
@@ -46,14 +47,14 @@
             a.href = url;
             a.target = "_blank";
             a.rel = "noopener noreferrer";
-            a.textContent = url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+            a.textContent = names[url] || url.replace(/^https?:\/\//, "").replace(/\/$/, "");
             li.appendChild(a);
             list.appendChild(li);
         });
         wrap.hidden = false;
     }
 
-    async function renderPdf(pdfUrl) {
+    async function renderPdf(pdfUrl, names) {
         var pdfjsLib = window.pdfjsLib;
         if (!pdfjsLib) {
             fail("Could not load the PDF viewer. Use the Download PDF button above.");
@@ -133,12 +134,12 @@
                 link.style.top = y1 + "px";
                 link.style.width = w + "px";
                 link.style.height = h + "px";
-                link.setAttribute("aria-label", "Open link: " + a.url);
+                link.setAttribute("aria-label", "Open link: " + (names[a.url] || a.url));
                 pageWrap.appendChild(link);
             });
         }
 
-        renderLinkList(orderedUrls);
+        renderLinkList(orderedUrls, names);
     }
 
     async function init() {
@@ -178,7 +179,7 @@
             return;
         }
 
-        renderPdf(entry.pdf);
+        renderPdf(entry.pdf, entry.links || {});
     }
 
     document.addEventListener("DOMContentLoaded", init);
