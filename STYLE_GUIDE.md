@@ -157,6 +157,14 @@ Variants:
 
 ---
 
+### Image loading skeletons
+`/js/skeleton.js` shows a shimmering placeholder behind each image until it loads, and a plain tint if it fails. On a new page:
+- Add `<script src="/js/skeleton.js"></script>` in `<head>`, without `defer`.
+- Give every `<img>` `width` and `height` equal to the file's pixel size, so its space is reserved. CSS still controls the displayed size.
+- If CSS sizes an image with `width: auto; height: auto`, also give its `.img-skeleton` state a size (see "Image skeletons" in `css/styles.css`).
+
+---
+
 ## 6) Layout & Spacing
 
 - **Max content width**: `--max: 1200px`, centered via `.container` (`width: min(var(--max), 100% - 2*var(--pad))`).

@@ -3647,6 +3647,8 @@ body.has-promo .promo-banner{
     background: rgba(8, 52, 78, 0.06);
 }
 .blog-card__img{
+    position: absolute; /* so a tall cover can't stretch the 16:9 frame */
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -4660,6 +4662,7 @@ body.has-promo .promo-banner{
 
 .team-card--center{
     grid-column: 1 / -1;
+    width: 100%; /* full size before the photo loads */
     max-width: calc(50% - 14px);
     justify-self: center;
 }
@@ -5022,4 +5025,41 @@ body.has-promo .promo-banner{
 .nl-links__list a{
     color: var(--accent);
     word-break: break-word;
+}
+
+/* =========================
+   Image skeletons
+   /js/skeleton.js adds .img-skeleton while an image loads and
+   .img-failed if it can't. The doubled class outranks the page-specific
+   background rules. The color is visible on both light and navy sections.
+========================= */
+img.img-skeleton.img-skeleton{
+    color: transparent; /* hide alt text until we know the image failed */
+    background:
+        linear-gradient(100deg, transparent 30%, rgba(255,255,255,0.45) 50%, transparent 70%)
+        0 0 / 300% 100%,
+        rgba(127,182,204,0.30);
+    animation: img-shimmer 1.6s linear infinite;
+}
+img.img-failed.img-failed{
+    background: rgba(127,182,204,0.30);
+}
+@keyframes img-shimmer{
+    from{ background-position: 100% 0, 0 0; }
+    to{ background-position: 0% 0, 0 0; }
+}
+@media (prefers-reduced-motion: reduce){
+    img.img-skeleton.img-skeleton{ animation: none; }
+}
+
+/* These images are sized by their own file, so give the skeleton a size */
+img.makeathon-partner__logo.img-skeleton{
+    width: min(280px, 85%);
+    height: 100%;
+}
+img.nl-card__img.img-skeleton{
+    height: 260px;
+}
+img.makeathon-hero__logo.img-skeleton{
+    width: 380px;
 }

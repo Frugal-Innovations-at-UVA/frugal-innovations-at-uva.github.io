@@ -19,9 +19,9 @@ We were proud to see:
 
 The feedback was constructive, encouraging, and full of excitement for where these ideas might go. Every team demonstrated tremendous growth and dedication, and we couldn’t be prouder of the work presented.
 
-![FISH general member meeting group photo](/assets/blog/2025/semester-recap-1.jpg)
+<img src="/assets/blog/2025/semester-recap-1.jpg" width="2304" height="1536" alt="FISH general member meeting group photo" />
 
-![FISH team photo](/assets/blog/2025/semester-recap-2.jpg)
+<img src="/assets/blog/2025/semester-recap-2.jpg" width="2304" height="1536" alt="FISH team photo" />
 
 ## Looking Ahead
 
