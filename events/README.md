@@ -135,6 +135,8 @@ If the details content is longer than the card height, it will scroll inside the
 
 ## Adding the flyer/poster image
 
+Every page loads `/js/skeleton.js`, which shows a placeholder while images load. You don't need to do anything extra for event posters: the frame already reserves their space.
+
 1) Put the image file here:
 - `/assets/events/`
 

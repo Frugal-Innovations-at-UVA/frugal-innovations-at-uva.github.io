@@ -1,4 +1,4 @@
-![Hip morphology differences diagram](/assets/blog/2026/hip-knee-inequities.jpg)
+<img src="/assets/blog/2026/hip-knee-inequities.jpg" width="800" height="588" alt="Hip morphology differences diagram" />
 
 Hip and knee replacements are among the most common implants worldwide, with roughly 540,000 hip replacements performed annually in the U.S.1 Despite this, devices have largely been designed around male anatomy, leading to poorer outcomes for women. For example, women have a 29% higher risk of hip implant failure.
 

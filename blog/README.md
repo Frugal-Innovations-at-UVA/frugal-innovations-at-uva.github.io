@@ -46,7 +46,9 @@ Store post images here:
 
 Then reference them in Markdown like:
 
-![Caption](/assets/blog/<year>/my-image.jpg)
+<img src="/assets/blog/<year>/my-image.jpg" width="1600" height="900" alt="Caption" />
+
+Set `width` and `height` to the image file's real pixel size so the page doesn't jump while it loads. (Plain Markdown `![Caption](...)` still works, but can't reserve that space.)
 
 Example image path:
 
@@ -102,6 +104,7 @@ Create `/blog/<year>/<slug>/index.html` with:
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Blog | FISH at UVA</title>
     
+        <script src="/js/skeleton.js"></script>
         <link rel="stylesheet" href="/css/styles.css" />
         <link rel="icon" type="image/png" href="/assets/brand/fish-main.png" />
     </head>
